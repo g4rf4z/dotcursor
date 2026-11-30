@@ -78,7 +78,7 @@ Every symlink points to the same clone, so a single `git pull` updates the rules
 
 ## Structure
 
-The same conventions are duplicated in two formats, one per tool, because each tool requires a different rule file extension and frontmatter (Cursor: `.mdc` with `globs`/`alwaysApply`; Claude Code: `.md` with `paths`). Content is kept in sync by hand; see `rules/` for the canonical wording and mirror any change into the matching `claude-rules/` file. Only the frontmatter differs between the two copies.
+The same conventions are duplicated in two formats, one per tool, because each tool requires a different rule file extension and frontmatter (Cursor: `.mdc` with `globs`/`alwaysApply`; Claude Code: `.md` with `paths`). Content is kept in sync by hand; see `rules/` for the canonical wording and mirror any change into the matching `claude-rules/` file. Only the frontmatter and the project instructions file (`AGENTS.md` for Cursor, `CLAUDE.md` for Claude Code) differ between the two copies.
 
 ```
 rules/     # Cursor rules (.mdc)
