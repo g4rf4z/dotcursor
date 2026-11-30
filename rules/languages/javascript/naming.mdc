@@ -4,7 +4,7 @@ alwaysApply: false
 ---
 
 Files:
-- Use `kebab-case` for filenames (e.g. `date-utils.ts`, `user-service.ts`, `validation-schema.ts`)
+- Use `kebab-case` for filenames (e.g. `date-utils.ts`, `user-service.ts`, `validation-schema.ts`), unless the framework requires another name (e.g. `_app.tsx`, `[id].vue`, `+page.ts`)
 
 Types and classes:
 - Use `PascalCase` for classes and type-like names

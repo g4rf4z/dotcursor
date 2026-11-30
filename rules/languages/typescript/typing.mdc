@@ -7,7 +7,7 @@ Applies to `.vue` files only when the script block uses `lang="ts"`.
 
 Typing:
 - Prefer inference for local values
-- Avoid `any`. Use `unknown` and narrow via type guards or schema validation before access. Use the project's existing schema library when one is established; default to Zod otherwise
+- Avoid `any`. Use `unknown` and narrow via type guards or schema validation before access. Use the project's existing schema library when one is established; otherwise narrow with type guards
 - Avoid type assertions (`as T`). Allowed without justification: `as const`, DOM narrowing after a known query (`as HTMLElement`), and assertions made immediately after a runtime check.
 - Use `satisfies T` over `as T` to verify conformance without widening literals
 - Never use the non-null operator `!` unless the value is structurally guaranteed in the surrounding scope
@@ -23,7 +23,6 @@ Enumerations:
 
 Generics:
 - Use generics when the return type depends on the input type. Otherwise use `unknown`
-- Constrain with `extends` whenever the body relies on a shape (e.g. `<T extends { id: string }>`)
 
 Nullability:
 - At boundaries: on failure, throw a domain error or return a typed Result (`{ ok: true; value } | { ok: false; error }`) rather than silently returning `null` or `undefined`

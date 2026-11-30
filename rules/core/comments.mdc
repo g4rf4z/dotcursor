@@ -8,11 +8,11 @@ Content:
 
 Wording:
 - Write every comment in US English
-- Write comments as full sentences that start with a capital letter and end with a period (e.g. `The value is checked first.`, not `Checked first.`)
+- Write comments as full sentences that end with a period (e.g. `The value is checked first.`, not `Checked first.`)
 - Wrap every code identifier and literal value in backticks, including at the start of a sentence (e.g. `` `--space-4` ``, `` `fetchUser()` ``, `` `null` ``)
 
 Placement:
-- Place each comment on its own line, directly above the code it describes; never at the end of a line of code
+- Place each comment on its own line, directly above the code it describes
 - Wrap comments at the project's line length (e.g. Prettier `printWidth`), or at 100 characters when the project sets none
 - When a comment describes a whole block (e.g. a CSS rule, a function, an `if` statement), place it directly above the block's opening line, not inside it
 
