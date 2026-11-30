@@ -9,7 +9,7 @@ Content:
 Wording:
 - Write every comment in US English
 - Write comments as full sentences that end with a period (e.g. `The value is checked first.`, not `Checked first.`)
-- Wrap every code identifier and literal value in backticks, including at the start of a sentence (e.g. `` `--space-4` ``, `` `fetchUser()` ``, `` `null` ``)
+- Wrap every code identifier and literal value in backticks (e.g. `` `fetchUser()` ``, `` `null` ``, `` `--space-4` ``), but never start a sentence with one; reword the sentence instead (e.g. `` The `show()` call runs first. ``, not `` `show()` runs first. ``)
 
 Placement:
 - Place each comment on its own line, directly above the code it describes
